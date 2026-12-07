@@ -67,6 +67,14 @@ and the first thing you do is position it.
 Nothing about the rendered card reads this — it is an editing aid, and `locked: true` in
 the YAML changes nothing a viewer sees.
 
+### Lock all
+
+The padlock next to Undo and Redo locks everything at once, which helps on a phone or
+tablet where a tap easily turns into a drag. While it is on, nothing can be dragged,
+resized by a handle or moved with the arrow keys; everything can still be selected and
+edited. It changes no element's `locked` value, so switching it off restores things as
+they were. The choice is remembered per browser, not saved to YAML.
+
 ## Tracing over an existing plan
 
 Open **Project → Plan → Trace template** and choose **Load PDF or image…**.
